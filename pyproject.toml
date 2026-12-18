@@ -1,0 +1,15 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="sheetforge-mcp"
+version="0.1.0"
+description="Zero-dependency spreadsheet/data MCP server with Bangladesh business tools"
+readme="README.md"
+license={text="MIT"}
+authors=[{name="Abu Samet Ibna Haque"}]
+requires-python=">=3.11"
+[project.scripts]
+sheetforge-mcp="sheetforge_mcp.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
